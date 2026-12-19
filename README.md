@@ -1,4 +1,4 @@
-# zfl.github.io
+# FuleiZhang.github.io
 
 Personal site of Fulei Zhang, built by GitHub Pages (Jekyll).
 
