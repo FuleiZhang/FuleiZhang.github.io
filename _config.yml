@@ -1,0 +1,23 @@
+title: Fulei Zhang
+description: "AI Researcher · Post-Training, Reward Modeling & Conversational AI"
+author: Fulei Zhang
+lang: en
+timezone: UTC
+permalink: /writing/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  # Posts are technical: keep "--flag", quotes and "..." exactly as typed.
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols:
+    ndash: "--"
+    mdash: "---"
+    hellip: "..."
+    laquo: "<<"
+    raquo: ">>"
+    laquo_space: "<< "
+    raquo_space: " >>"
+exclude:
+  - README.md
