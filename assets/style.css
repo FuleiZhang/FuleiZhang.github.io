@@ -175,6 +175,6 @@ th[scope="row"] { white-space: nowrap; width: 1%; }
   .post-nav { grid-template-columns: 1fr; }
   .post-nav .older, .post-nav .newer { grid-column: 1; }
   .nav-links { gap: 1rem; }
-  .site-name { font-size: 0; gap: 0; }
+  .nav-links .optional { display: none; }
   th[scope="row"] { white-space: normal; width: auto; }
 }
