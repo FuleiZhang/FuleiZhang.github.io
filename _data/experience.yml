@@ -1,0 +1,11 @@
+- org: CHAI AI
+  role: AI Researcher
+  dates: Apr 2026 – Now
+  paragraphs:
+    - "Research in reward modeling, including reward-signal discovery and design; preference BT reward model, regression, and multilabel reward-model training; and reward signal ensemble methods, and model mergeing. Trained a reward model used in GRPO that improved a user engagement metric by 20%+ deployed in production."
+    - "Work on post-training latest open-source models including GLM, Gemma, and DeepSeek, using Transformers, Megatron-SWIFT, and vLLM across NVIDIA B200 and AMD MI325X GPU systems. Fast iteration,"
+- org: Amazon
+  role: Applied Scientist
+  dates: Feb 2020 – Mar 2026
+  paragraphs:
+    - "Worked on Customer Service AI team, developing conversational chatbot for Amazon Retail Customer Service. Led the design and deployment of LLM agents for Amazon customer service: an agent that follows customer-service policies and workflows, selects tools, and composes replies, and the real-time safety and compliance layer that checks its responses. The work spanned synthetic data, SFT and RL training, and guardrail models."

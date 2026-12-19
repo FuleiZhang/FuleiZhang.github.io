@@ -1,8 +1,11 @@
 <ul class="post-list">
 {%- for post in include.posts %}
   <li>
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="post-summary"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' }}</time> · {{ post.description }}</span>
+    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+    <div>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span class="post-summary"><span class="sep"> · </span>{{ post.description }}</span>
+    </div>
   </li>
 {%- endfor %}
 </ul>

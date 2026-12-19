@@ -3,24 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.layout == 'home' %}{{ site.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
+<meta name="color-scheme" content="light dark">
+<title>{% if page.home %}{{ site.title }} · AI Researcher{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
 <meta name="author" content="{{ site.author }}">
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
-<body>
+<body class="{% if page.home %}is-home{% else %}is-inner{% endif %}">
 <header class="site-header">
-  <nav>
-    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <a href="{{ '/writing/' | relative_url }}">Writing</a>
+  <nav class="wrap">
+    <a class="site-name" href="{{ '/' | relative_url }}"><span class="mark" aria-hidden="true">FZ</span>{{ site.title }}</a>
+    <span class="nav-links">
+      <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+      <a href="{{ '/#publications' | relative_url }}">Publications</a>
+      <a href="mailto:zhang.fulei@columbia.edu">Email</a>
+    </span>
   </nav>
 </header>
-<main>
+<main class="wrap">
 {{ content }}
 </main>
+<footer class="site-footer">
+  <div class="wrap">© {{ site.time | date: '%Y' }} {{ site.author }}</div>
+</footer>
 </body>
 </html>

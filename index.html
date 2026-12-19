@@ -1,0 +1,82 @@
+---
+layout: default
+home: true
+title: Fulei Zhang
+tagline: "AI Researcher · Post-Training, Reward Modeling & Conversational AI"
+email: zhang.fulei@columbia.edu
+intro: "I’m Fulei Zhang, an AI Researcher at CHAI AI. My research focuses on large language models (LLMs), especially post-training, and spans training, inference, and large-scale experimentation. Previously, I was an Applied Scientist at Amazon."
+research_lead: "I work on reward models and post-training systems for capable, reliable language models, and study the empirical and systems questions behind training them:"
+writing_lead: "Notes from fine-tuning MoE models"
+---
+<section class="hero">
+  <p class="eyebrow">Hello!</p>
+  <h1>{{ page.title }}</h1>
+  <p class="tagline">{{ page.tagline }}</p>
+  <p class="intro">{{ page.intro }}</p>
+  <p class="links"><a class="button" href="mailto:{{ page.email }}">Email</a></p>
+</section>
+
+<section class="band" id="research">
+  <h2>Research focus</h2>
+  <div class="band-body">
+    <p>{{ page.research_lead }}</p>
+    <dl class="focus-grid">
+      {%- for item in site.data.research %}
+      <div class="focus">
+        <dt>{{ item.topic }}:</dt>
+        <dd>{{ item.text }}</dd>
+      </div>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="writing">
+  <h2>Writing</h2>
+  <div class="band-body">
+    <p class="lead">{{ page.writing_lead }}</p>
+    {% include post-list.html posts=site.posts %}
+    <p class="more"><a href="{{ '/writing/' | relative_url }}">All articles</a></p>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <h2>Experience</h2>
+  <div class="band-body">
+    {%- for job in site.data.experience %}
+    <div class="entry">
+      <div class="entry-head">
+        <h3>{{ job.org }} · {{ job.role }}</h3>
+        <span class="dates">{{ job.dates }}</span>
+      </div>
+      {%- for p in job.paragraphs %}
+      <p>{{ p }}</p>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="band" id="publications">
+  <h2>Publications</h2>
+  <div class="band-body">
+    {%- for pub in site.data.publications %}
+    <div class="entry">
+      <h3><a href="{{ pub.url }}">{{ pub.title }}</a></h3>
+      <p class="byline">{{ pub.authors | replace: site.author, '<span class="me">Fulei Zhang</span>' }} · <em>{{ pub.venue }}</em></p>
+      <p>{{ pub.summary }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="band" id="education">
+  <h2>Education</h2>
+  <div class="band-body">
+    <ul class="plain">
+      {%- for ed in site.data.education %}
+      <li><strong>{{ ed.school }}</strong> · {{ ed.degree }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,10 @@
+- title: "PersonaChatBench: Evaluating Chat Assistants with Diverse Simulated Users"
+  url: https://arxiv.org/pdf/2610.42060
+  authors: "Zheyuan Deng, Taoran Li, Jingwen Zhang, Yuante Li, Dachuan Zhao, Fulei Zhang, et al."
+  venue: "arXiv preprint, October 2026"
+  summary: "Introduces a benchmark that pairs each task with several simulated users, each driven by a private persona card of needs, preferences and interaction behaviors. Evaluating 20 language models across six domains shows that strong task performance does not necessarily mean a user's individual needs are met."
+- title: "Stylistic Shifts in Human–LLM Conversations: Challenges and Adaptation"
+  url: https://openreview.net/pdf/323aa5d2533829f0dfcf0651461ff78eaa9edd83.pdf
+  authors: "Fulei Zhang, Zhou Yu"
+  venue: "NeurIPS 2025 Workshop on Reliable ML from Unreliable Data"
+  summary: "Analyzes how user language differs between human–LLM and human–human interactions, then evaluates style-aware post-training data augmentation against inference-time reformulation. Stylistically diverse training data improves intent detection on real human–LLM messages."

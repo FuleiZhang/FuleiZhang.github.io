@@ -1,0 +1,8 @@
+- topic: Reward modeling
+  text: discovering useful reward signals and translating them into preference-learning, scalar-regression, and multilabel prediction tasks.
+- topic: Post-training & RL
+  text: reward systems for GRPO, supervised fine-tuning, and post-training recipes for open-source foundation models.
+- topic: Evaluation & reliability
+  text: designing measurable training signals, diagnosing failure modes, and connecting offline evaluation to user and business outcomes.
+- topic: Scalable training
+  text: reproducible experimentation across models, data, and multi-node training and inference infrastructure.
